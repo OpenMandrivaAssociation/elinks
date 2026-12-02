@@ -41,6 +41,7 @@ BuildRequires:	pkgconfig(openssl)
 BuildRequires:	pkgconfig(x11)
 BuildRequires:	pkgconfig(zlib)
 BuildRequires:	pkgconfig(libzstd)
+BuildRequires:	pkgconfig(liblzma)
 Provides:	webclient
 Provides:	links
 Requires(post,preun,postun):	rpm-helper
