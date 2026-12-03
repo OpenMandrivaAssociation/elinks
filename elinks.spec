@@ -61,8 +61,7 @@ customizable and can be extended via scripts. Its features include:
 %{_bindir}/elinks
 %doc %{_docdir}/%{name}
 %config(noreplace) %{_sysconfdir}/elinks.conf
-%{_mandir}/man1/elinks.1*
-%{_mandir}/man5/*
+# 0.20 installs the manual as HTML under docdir, not as roff man pages.
 
 %install -a
 mkdir -p %{buildroot}%{_sysconfdir}
