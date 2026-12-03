@@ -57,7 +57,7 @@ customizable and can be extended via scripts. Its features include:
 - can download files in background
 - HTTP authentication
 
-%files -f %{name}.lang
+%files
 %{_bindir}/elinks
 %doc %{_docdir}/%{name}
 %config(noreplace) %{_sysconfdir}/elinks.conf
@@ -67,5 +67,3 @@ customizable and can be extended via scripts. Its features include:
 %install -a
 mkdir -p %{buildroot}%{_sysconfdir}
 install -m 644 %{SOURCE1} %{buildroot}%{_sysconfdir}/elinks.conf
-
-%find_lang %{name} --all-name --with-man
