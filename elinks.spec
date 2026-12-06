@@ -1,6 +1,6 @@
 Summary:	Lynx-like text WWW browser
 Name:		elinks
-Version:	0.20.0
+Version:	0.20.1
 Release:	1
 License:	GPLv2+
 Group:		Networking/WWW
